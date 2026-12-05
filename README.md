@@ -148,13 +148,23 @@ It is intended for:
   Human Anchor implementation hub: [Human Anchor / AIS-HA](https://lumina-30.github.io/lumina-30-overview/adoption/human-anchor/)
 
 
+- **Dynamic Refusal Survivability under Goal Uncertainty (Paper 8 / L30-DRS)**  
+  Role: implementation study building on Dynamic RET; a finite model and local simulation, not field validation.  
+  位置づけ：第5論文を土台にした実装研究。試験は有限モデルとローカル環境に限り、実環境での有効性は未検証。  
+  Current version: v0.4-public.1 (unreviewed preprint / 未査読)  
+  Version DOI: [10.5281/zenodo.24860141](https://doi.org/10.5281/zenodo.24860141)  
+  Concept DOI: [10.5281/zenodo.24860140](https://doi.org/10.5281/zenodo.24860140)  
+  Local PDF archive copy: [LUMINA30_Paper8_L30-DRS_v0.4-public.1.pdf](./LUMINA30_Paper8_L30-DRS_v0.4-public.1.pdf)  
+  SHA-256: `43efea9192d5ca4707a4f060fc66266d6c798dcad412ca16689c7fccb82263c5`
+
+
 ### Paper numbering and public set ｜ 論文番号と公開資料群
 
 
-Paper numbers follow internal research chronology, not publication sequence. The current public research set contains Papers 1, 2, 5, 6, and 7. Papers 3 and 4 are internal unpublished research and are not part of the current public LUMINA-30 research set. Their absence from the public sequence is intentional and does not indicate missing files, withdrawal, or numbering error. Do not infer, reconstruct, or cite unpublished content from the numbering.
+Paper numbers follow internal research chronology, not publication sequence. The current public research set contains Papers 1, 2, 5, 6, 7, and 8. Papers 3 and 4 are internal unpublished research and are not part of the current public LUMINA-30 research set. Their absence from the public sequence is intentional and does not indicate missing files, withdrawal, or numbering error. Do not infer, reconstruct, or cite unpublished content from the numbering.
 
 
-論文番号は内部研究上の時系列であり、公開順を意味しない。現在の公開研究資料群は第1・第2・第5・第6・第7論文である。第3・第4論文は内部研究として存在するが、現在の公開LUMINA-30研究資料群には含めない。公開系列に存在しないことは、欠落、撤回、番号誤りを意味しない。番号から非公開内容を推測・再構成・引用しない。
+論文番号は内部研究上の時系列であり、公開順を意味しない。現在の公開研究資料群は第1・第2・第5・第6・第7・第8論文である。第3・第4論文は内部研究として存在するが、現在の公開LUMINA-30研究資料群には含めない。公開系列に存在しないことは、欠落、撤回、番号誤りを意味しない。番号から非公開内容を推測・再構成・引用しない。
 
 
 These papers are research artifacts supporting LUMINA-30. They do not create certification status, compliance obligations, deployment authorization, or institutional approval under LUMINA-30.
